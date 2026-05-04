@@ -16,11 +16,6 @@ export default function Nav() {
       <a href="#top" className="nav-brand">
         <img src="/assets/stencil-logo-lockup.png" alt="Stencil Engineering Pvt Ltd" className="nav-logo" />
       </a>
-      <div className="nav-links">
-        {NAV_ITEMS.map(item => (
-          <a key={item} href={`#${item.toLowerCase()}`}>{item}</a>
-        ))}
-      </div>
       <div className="nav-cta">
         <button className="nav-btn"
                 onClick={() => document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })}>
