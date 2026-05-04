@@ -63,9 +63,8 @@ export const TESTIMONIALS = [
 
 export const STATS = [
   { v: '35+',    l: 'Years of service' },
-  { v: '1,200+', l: 'Projects delivered' },
-  { v: '14',     l: 'States across India' },
-  { v: '4.2M',   l: 'Sq ft executed' },
+  { v: '200+', l: 'Projects delivered' },
+  { v: '7 M+',   l: 'Sq ft area developed' },
 ];
 
 export const TEAM = [
